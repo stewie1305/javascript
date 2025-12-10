@@ -1,0 +1,15 @@
+.navtab-content-item{
+    width: 300px;
+    display: none;
+}
+.navtab-content-item img{
+    display: block;
+    width: 100%;
+    height: auto;
+}
+.navtab-btn.actived {
+    background-color: aqua;
+}
+.navtab-content-item.actived{
+    display: block;
+}
